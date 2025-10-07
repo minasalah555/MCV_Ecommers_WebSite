@@ -1,0 +1,61 @@
+﻿<h1>First View1 With Mina Salah</h1>
+<div id="div1">
+    Div
+</div>
+
+<!--Block of Code --->
+@{
+    /// synatx of code C# 
+    int x=10;
+    int y=x+7;
+        
+}
+<!-- inLine Code -->
+
+@(x+y)
+<!---->
+@DateTime.Now.ToLongDateString()
+
+@if (x > y)
+{
+    @* x += 0; *@
+    <h1>  X = @x is greater than Y = @y </h1>
+}
+else
+{
+    <h1> Y = @y is greater than X = @x</h1>
+
+}
+@for (int i = 0; i < 10; i++)
+{
+    if (i % 2 == 0)
+    {
+        @* i += 10; *@
+
+    <li> Is Even Number @i</li>
+        
+    }
+    else
+    {
+        <li> Is Odd Number  @i</li>
+
+    }
+}
+
+<style>
+    #div1{
+        color:indianred;
+        background-color:aqua;
+    }
+</style>
+
+<script>
+
+    alert("Mina");
+</script>
+
+
+
+
+
+

@@ -1,0 +1,44 @@
+﻿@model Instructor
+
+<div class="table-responsive shadow-sm rounded">
+    <table class="table table-striped table-hover align-middle">
+        <thead class="table-bordered text-center">
+            <tr>
+                <th>ID</th>
+                <th>Image</th>
+                <th>Name</th>
+                <th>Salary</th>
+                <th>Address</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>@Model.ID</td>
+                <td><img src="/Images/@Model.Image" width="200px" ; alt="@Model.Name" /></td>
+                <td>@Model.Name</td>
+                <td>@Model.Salary.ToString("C")</td>
+                <td>@Model.Address</td>
+                <td>
+                    <a href="/Instructor/Index" class="btn btn-sm btn-outline-primary">View</a>
+                    <a href="/Instructor/Edit/@Model.ID" class="btn btn-sm btn-outline-success">Edit</a>
+                    <a href="/Instructor/Delete/@Model.ID" class="btn btn-sm btn-outline-danger">Delete</a>
+                </td>
+            </tr>
+          
+        </tbody>
+    </table>
+
+@* <div class="col-12 col-sm-6 col-md-4 col-lg-3 mb-3">
+    <div class="card h-100">
+        <img src="/Images/@Model.Image" ;width="100%" ;>
+        <div class="card-body">
+            <h6 class="card-title">@Model.Name <small class="text-muted">#@Model.ID</small></h6>
+            <p class="card-text small">@Model.Address</p>
+            <p class="mb-0"><strong>Salary:</strong> @Model.Salary.ToString("C")</p>
+        </div>
+        <div class="card-footer bg-transparent">
+            <a href="/Instructor/Index" class="btn btn-sm btn-outline-primary w-100">All</a>
+        </div>
+    </div>
+</div> *@
