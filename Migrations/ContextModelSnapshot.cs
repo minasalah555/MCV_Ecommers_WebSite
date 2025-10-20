@@ -67,7 +67,7 @@ namespace PWD.Migrations
                             Degree = 100,
                             DepartmentID = 2,
                             Hours = 6,
-                            MinDegree = 90,
+                            MinDegree = 60,
                             Name = "JavaScript"
                         },
                         new
@@ -76,8 +76,71 @@ namespace PWD.Migrations
                             Degree = 100,
                             DepartmentID = 3,
                             Hours = 60,
-                            MinDegree = 80,
+                            MinDegree = 50,
                             Name = "Java"
+                        },
+                        new
+                        {
+                            ID = 4,
+                            Degree = 100,
+                            DepartmentID = 1,
+                            Hours = 40,
+                            MinDegree = 50,
+                            Name = "C# Fundamentals"
+                        },
+                        new
+                        {
+                            ID = 5,
+                            Degree = 100,
+                            DepartmentID = 1,
+                            Hours = 50,
+                            MinDegree = 50,
+                            Name = "ASP.NET MVC"
+                        },
+                        new
+                        {
+                            ID = 6,
+                            Degree = 100,
+                            DepartmentID = 1,
+                            Hours = 35,
+                            MinDegree = 50,
+                            Name = "Entity Framework Core"
+                        },
+                        new
+                        {
+                            ID = 7,
+                            Degree = 100,
+                            DepartmentID = 2,
+                            Hours = 45,
+                            MinDegree = 50,
+                            Name = "Angular Basics"
+                        },
+                        new
+                        {
+                            ID = 8,
+                            Degree = 100,
+                            DepartmentID = 2,
+                            Hours = 45,
+                            MinDegree = 50,
+                            Name = "React with TypeScript"
+                        },
+                        new
+                        {
+                            ID = 9,
+                            Degree = 100,
+                            DepartmentID = 3,
+                            Hours = 30,
+                            MinDegree = 50,
+                            Name = "SQL & Database Design"
+                        },
+                        new
+                        {
+                            ID = 10,
+                            Degree = 100,
+                            DepartmentID = 3,
+                            Hours = 25,
+                            MinDegree = 50,
+                            Name = "Software Testing"
                         });
                 });
 
@@ -127,6 +190,174 @@ namespace PWD.Migrations
                             CourseID = 2,
                             Degree = 90,
                             TraineeID = 3
+                        },
+                        new
+                        {
+                            ID = 4,
+                            CourseID = 4,
+                            Degree = 80,
+                            TraineeID = 4
+                        },
+                        new
+                        {
+                            ID = 5,
+                            CourseID = 5,
+                            Degree = 45,
+                            TraineeID = 5
+                        },
+                        new
+                        {
+                            ID = 6,
+                            CourseID = 6,
+                            Degree = 65,
+                            TraineeID = 6
+                        },
+                        new
+                        {
+                            ID = 7,
+                            CourseID = 7,
+                            Degree = 90,
+                            TraineeID = 7
+                        },
+                        new
+                        {
+                            ID = 8,
+                            CourseID = 8,
+                            Degree = 40,
+                            TraineeID = 8
+                        },
+                        new
+                        {
+                            ID = 9,
+                            CourseID = 9,
+                            Degree = 70,
+                            TraineeID = 9
+                        },
+                        new
+                        {
+                            ID = 10,
+                            CourseID = 10,
+                            Degree = 85,
+                            TraineeID = 10
+                        },
+                        new
+                        {
+                            ID = 11,
+                            CourseID = 4,
+                            Degree = 30,
+                            TraineeID = 11
+                        },
+                        new
+                        {
+                            ID = 12,
+                            CourseID = 5,
+                            Degree = 92,
+                            TraineeID = 12
+                        },
+                        new
+                        {
+                            ID = 13,
+                            CourseID = 6,
+                            Degree = 20,
+                            TraineeID = 13
+                        },
+                        new
+                        {
+                            ID = 14,
+                            CourseID = 7,
+                            Degree = 98,
+                            TraineeID = 14
+                        },
+                        new
+                        {
+                            ID = 15,
+                            CourseID = 8,
+                            Degree = 75,
+                            TraineeID = 15
+                        },
+                        new
+                        {
+                            ID = 16,
+                            CourseID = 9,
+                            Degree = 10,
+                            TraineeID = 16
+                        },
+                        new
+                        {
+                            ID = 17,
+                            CourseID = 10,
+                            Degree = 69,
+                            TraineeID = 17
+                        },
+                        new
+                        {
+                            ID = 18,
+                            CourseID = 4,
+                            Degree = 93,
+                            TraineeID = 18
+                        },
+                        new
+                        {
+                            ID = 19,
+                            CourseID = 5,
+                            Degree = 5,
+                            TraineeID = 19
+                        },
+                        new
+                        {
+                            ID = 20,
+                            CourseID = 6,
+                            Degree = 35,
+                            TraineeID = 20
+                        },
+                        new
+                        {
+                            ID = 21,
+                            CourseID = 1,
+                            Degree = 80,
+                            TraineeID = 2
+                        },
+                        new
+                        {
+                            ID = 22,
+                            CourseID = 2,
+                            Degree = 45,
+                            TraineeID = 1
+                        },
+                        new
+                        {
+                            ID = 23,
+                            CourseID = 3,
+                            Degree = 65,
+                            TraineeID = 1
+                        },
+                        new
+                        {
+                            ID = 24,
+                            CourseID = 4,
+                            Degree = 90,
+                            TraineeID = 1
+                        },
+                        new
+                        {
+                            ID = 25,
+                            CourseID = 5,
+                            Degree = 40,
+                            TraineeID = 2
+                        },
+                        new
+                        {
+                            ID = 26,
+                            CourseID = 6,
+                            Degree = 70,
+                            TraineeID = 2
+                        },
+                        new
+                        {
+                            ID = 27,
+                            CourseID = 7,
+                            Degree = 30,
+                            TraineeID = 1
                         });
                 });
 
@@ -298,7 +529,7 @@ namespace PWD.Migrations
                             ID = 1,
                             Address = "Assuit",
                             DepartmentID = 1,
-                            Grade = 65,
+                            Grade = 1,
                             Image = "1.jpg",
                             Name = "Hamamoa"
                         },
@@ -307,7 +538,7 @@ namespace PWD.Migrations
                             ID = 2,
                             Address = "Alex",
                             DepartmentID = 2,
-                            Grade = 80,
+                            Grade = 2,
                             Image = "2.jpg",
                             Name = "Sawan"
                         },
@@ -316,9 +547,162 @@ namespace PWD.Migrations
                             ID = 3,
                             Address = "Cairo",
                             DepartmentID = 3,
-                            Grade = 70,
+                            Grade = 3,
                             Image = "3.jpg",
                             Name = "Sara"
+                        },
+                        new
+                        {
+                            ID = 4,
+                            Address = "Cairo",
+                            DepartmentID = 1,
+                            Grade = 85,
+                            Image = "ahmed.jpg",
+                            Name = "Ahmed Khaled"
+                        },
+                        new
+                        {
+                            ID = 5,
+                            Address = "Giza",
+                            DepartmentID = 1,
+                            Grade = 90,
+                            Image = "sara.jpg",
+                            Name = "Sara Mohamed"
+                        },
+                        new
+                        {
+                            ID = 6,
+                            Address = "Alexandria",
+                            DepartmentID = 1,
+                            Grade = 75,
+                            Image = "omar.jpg",
+                            Name = "Omar Ali"
+                        },
+                        new
+                        {
+                            ID = 7,
+                            Address = "Cairo",
+                            DepartmentID = 2,
+                            Grade = 88,
+                            Image = "mina.jpg",
+                            Name = "Mina Adel"
+                        },
+                        new
+                        {
+                            ID = 8,
+                            Address = "Mansoura",
+                            DepartmentID = 2,
+                            Grade = 92,
+                            Image = "nour.jpg",
+                            Name = "Nourhan Tarek"
+                        },
+                        new
+                        {
+                            ID = 9,
+                            Address = "Tanta",
+                            DepartmentID = 2,
+                            Grade = 81,
+                            Image = "mostafa.jpg",
+                            Name = "Mostafa Mahmoud"
+                        },
+                        new
+                        {
+                            ID = 10,
+                            Address = "Cairo",
+                            DepartmentID = 2,
+                            Grade = 77,
+                            Image = "hana.jpg",
+                            Name = "Hana Fathy"
+                        },
+                        new
+                        {
+                            ID = 11,
+                            Address = "Aswan",
+                            DepartmentID = 3,
+                            Grade = 70,
+                            Image = "karim.jpg",
+                            Name = "Karim Reda"
+                        },
+                        new
+                        {
+                            ID = 12,
+                            Address = "Cairo",
+                            DepartmentID = 3,
+                            Grade = 89,
+                            Image = "aya.jpg",
+                            Name = "Aya Samir"
+                        },
+                        new
+                        {
+                            ID = 13,
+                            Address = "Giza",
+                            DepartmentID = 3,
+                            Grade = 83,
+                            Image = "eslam.jpg",
+                            Name = "Eslam Hassan"
+                        },
+                        new
+                        {
+                            ID = 14,
+                            Address = "Cairo",
+                            DepartmentID = 1,
+                            Grade = 95,
+                            Image = "marina.jpg",
+                            Name = "Marina Nabil"
+                        },
+                        new
+                        {
+                            ID = 15,
+                            Address = "Sohag",
+                            DepartmentID = 1,
+                            Grade = 80,
+                            Image = "adel.jpg",
+                            Name = "Adel Saad"
+                        },
+                        new
+                        {
+                            ID = 16,
+                            Address = "Alexandria",
+                            DepartmentID = 2,
+                            Grade = 87,
+                            Image = "laila.jpg",
+                            Name = "Laila Ahmed"
+                        },
+                        new
+                        {
+                            ID = 17,
+                            Address = "Cairo",
+                            DepartmentID = 2,
+                            Grade = 73,
+                            Image = "youssef.jpg",
+                            Name = "Youssef Ibrahim"
+                        },
+                        new
+                        {
+                            ID = 18,
+                            Address = "Giza",
+                            DepartmentID = 3,
+                            Grade = 90,
+                            Image = "dina.jpg",
+                            Name = "Dina Magdy"
+                        },
+                        new
+                        {
+                            ID = 19,
+                            Address = "Beni Suef",
+                            DepartmentID = 3,
+                            Grade = 78,
+                            Image = "tamer.jpg",
+                            Name = "Tamer Hany"
+                        },
+                        new
+                        {
+                            ID = 20,
+                            Address = "Cairo",
+                            DepartmentID = 3,
+                            Grade = 91,
+                            Image = "farah.jpg",
+                            Name = "Farah Adel"
                         });
                 });
 

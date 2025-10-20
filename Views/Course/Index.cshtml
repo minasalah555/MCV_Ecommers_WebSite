@@ -1,0 +1,34 @@
+﻿@model List<Course>
+@{
+    Layout = "_MyOwnLayout";
+    ViewData["Title"] = "Index";
+}
+
+<a asp-Action="New" , asp-controller="Course"
+   class="btn btn-primary px-5">Add New Course</a>
+
+<h1>Index</h1>
+<table class="table table-striped table-hover">
+
+        <thead>
+            <tr>
+            <th>Name</th>
+            <th>Degree</th>
+            <th>MinDegree</th>
+            <th>Hours</th>
+            </tr>
+        </thead>
+        @foreach (var item in Model)
+    {
+        <tbody>
+            <tr>
+                <th>@item.Name</th>
+                <th>@item.Degree</th>
+                <th>@item.MinDegree</th>
+                <th>@item.Hours</th>
+            </tr>
+        </tbody>
+    }
+      
+
+</table>

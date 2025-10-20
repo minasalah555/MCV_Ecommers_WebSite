@@ -336,3 +336,7 @@ C:\Users\Mina\source\repos\PWD\PWD\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Sc
 C:\Users\Mina\source\repos\PWD\PWD\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Scripting.resources.dll
 C:\Users\Mina\source\repos\PWD\PWD\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Scripting.resources.dll
 C:\Users\Mina\source\repos\PWD\PWD\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\Mina\source\repos\PWD\PWD\obj\Debug\net9.0\compressed\uzijo4p1fh-devepoo3hg.gz
+C:\Users\Mina\source\repos\PWD\PWD\obj\Debug\net9.0\compressed\tfp8h692vg-z1gv136zx9.gz
+C:\Users\Mina\source\repos\PWD\PWD\obj\Debug\net9.0\compressed\u9qq0kd8i5-69w57k644l.gz
+C:\Users\Mina\source\repos\PWD\PWD\obj\Debug\net9.0\compressed\f9ag03mhlm-n86y5v0x90.gz

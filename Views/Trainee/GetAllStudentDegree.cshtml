@@ -1,0 +1,43 @@
+﻿@model CourseDetailsTraineeName
+
+<h1>Student Name : @Model.StudentName</h1>
+<div class="container mt-4">
+    <div class="card shadow-lg border-0 rounded-4">
+        <div class="card-header bg-primary text-white text-center fw-bold fs-5">
+            Course Results
+        </div>
+        <div class="card-body p-0">
+            <table class="table table-hover table-striped mb-0 align-middle text-center">
+                <thead class="table-dark">
+                    <tr>
+                        <th scope="col">#</th>
+                        <th scope="col">Course</th>
+                        <th scope="col">Degree</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @{int i = 0; }
+                    @foreach (var item in Model.CourseDetails)
+                    {
+                        <tr>
+                             <td>@(i + 1)</td> 
+
+                            <td style="color:@item.Color" class="fw-semibold">
+                               @item.courseName
+                            </td>
+                            <td style="color:@item.Color" class="fw-semibold">
+                                @item.grade
+                            </td>
+                        </tr>
+                    }
+                   
+                </tbody>
+            </table>
+        </div>
+        <div class="card-footer text-muted text-center">
+            Total Courses: @Model.CourseDetails.Count
+        </div>
+    </div>
+</div>
+
+ 
